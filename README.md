@@ -16,3 +16,5 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠒⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 ![hippo](https://github.com/FatSpookyClown/FatSpookyClown/blob/86a9b4e2beb4200d76b3474b9b9f1334abb54050/Untitled-3.gif)
+
+![hippo](https://github.com/FatSpookyClown/FatSpookyClown/blob/15552dc2dd9ffd443a249d7da1a4a1717c0a678c/Untitled-2.gif)
