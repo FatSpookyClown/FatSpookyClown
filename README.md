@@ -20,3 +20,6 @@
 ![hippo](https://github.com/FatSpookyClown/FatSpookyClown/blob/15552dc2dd9ffd443a249d7da1a4a1717c0a678c/Untitled-2.gif)
 
 i will add kelly here later
+
+
+![image alt](https://github.com/FatSpookyClown/FatSpookyClown/blob/294ed93b49452749a95af988e59e89323b911961/AMMUDIU.png)
